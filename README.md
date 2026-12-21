@@ -37,8 +37,17 @@ The application helps users examine file properties, identify file types, calcul
 | Pillow | Image metadata extraction |
 | Hashlib | SHA-256 hashing |
 | JSON | Metadata report generation |
+
+⚙️ Installation Instructions
+
+Install the required Python libraries:
+
+```bash
+pip install -r requirements.txt
  
- 📂 Project Structure
+```
+
+📂 Project Structure
 
 ```text
 File-Metadata-Extractor/
