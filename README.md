@@ -37,6 +37,7 @@ The application helps users examine file properties, identify file types, calcul
 | Pillow | Image metadata extraction |
 | Hashlib | SHA-256 hashing |
 | JSON | Metadata report generation |
+ 
  📂 Project Structure
 
 ```text
